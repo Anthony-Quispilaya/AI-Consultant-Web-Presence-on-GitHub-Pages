@@ -1,0 +1,83 @@
+name: Anthony Quispilaya
+title: AI Consultant
+location: New Jersey, USA
+tagline: Practical AI strategy, hands-on training, and delivery support for teams.
+about: "I empower small and mid-sized organizations to adopt AI with confidence
+  and effectiveness. My focus is on delivering practical outcomes: clear
+  strategies, capable teams, and tailored solutions that align with your tools
+  and data. I offer engagements from one-time advisory sessions to comprehensive
+  multi-week support alongside your product and engineering teams."
+services:
+  - name: AI Enablement Training
+    description: Interactive training for leaders and teams to understand modern AI
+      capabilities, limits, and best practices.
+    outcomes:
+      - Build shared vocabulary and realistic expectations
+      - Learn safe prompting and evaluation techniques
+      - Identify the highest-value use cases for your business
+  - name: AI Strategy & Roadmapping
+    description: A lightweight strategy package to prioritize use cases, reduce
+      risk, and align stakeholders.
+    outcomes:
+      - Use-case shortlist with ROI and feasibility scoring
+      - Data and security considerations surfaced early
+      - 30/60/90-day roadmap with next steps
+  - name: Development Support & Prototyping
+    description: Hands-on help shipping AI features—prototypes, integrations, and
+      production hardening.
+    outcomes:
+      - Rapid proof-of-concept aligned to real workflows
+      - Guidance on architecture, evals, and reliability
+      - Knowledge transfer to your internal team
+projects:
+  - name: Creator Copilot
+    problem: Independent filmmakers/creators struggle to manage complex project
+      finances (budgeting, cash flow timing, spend tracking by department,
+      taxes/tax credits) without formal accounting training.
+    solution: Built a conversational AI interface that answers real-world finance
+      questions with actionable guidance tailored to creator workflows
+      (production budgeting, cash flow modeling, department spend tracking,
+      tax-credit awareness). My role was as frontend developer.
+    tech:
+      - React
+      - React Router
+      - Tailwind CSS
+      - shadcn/ui
+      - JavaScript/TypeScript
+      - Node.js
+      - Supabase (auth)
+      - Gemini LLM API
+      - prompt engineering
+    links:
+      - label: tapyoca.com
+        url: https://tapyoca.com/
+  - name: Internal Knowledge Assistant
+    problem: Teams struggled to find answers across scattered docs and tickets.
+    solution: Built a retrieval-augmented assistant to search internal sources with
+      guardrails and citations.
+    tech:
+      - React
+      - Node.js
+      - Vector search
+    links:
+      - label: GitHub (sample)
+        url: https://github.com/
+  - name: Sales Call Summaries
+    problem: Reps lost time writing follow-ups and extracting action items.
+    solution: Implemented a pipeline to summarize transcripts and draft emails with
+      review checkpoints.
+    tech:
+      - Python
+      - LLM API
+      - Automation
+    links:
+      - label: Case study (placeholder)
+        url: https://example.com/
+contact:
+  email: anthonyquispilaya@gmail.com
+  linkedin: https://www.linkedin.com/in/anthony-quispilaya/
+  github: https://github.com/Anthony-Quispilaya
+  website: https://anthonyjquispilaya.com/
+branding:
+  accentColor: "#2563eb"
+  logoText: AQ
